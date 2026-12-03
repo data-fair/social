@@ -77,7 +77,7 @@
     "nuxt": "^2.18.1",
     "patch-package": "^8.0.0",
     "reconnecting-websocket": "^4.4.0",
-    "sanitize-html": "^2.14.0",
+    "sanitize-html": "^2.18.1",
     "tinycolor2": "^1.6.0",
     "vue": "^2.7.16"
   },
