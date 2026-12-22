@@ -52,7 +52,7 @@
     "i18n": "^0.15.1",
     "iframe-resizer": "^4.4.5",
     "js-cookie": "^3.0.5",
-    "mongodb": "^5.9.2",
+    "mongodb": "^7.9.0",
     "nuxt-start": "^2.18.1",
     "original-url": "^1.2.3",
     "ws": "^8.18.1"
